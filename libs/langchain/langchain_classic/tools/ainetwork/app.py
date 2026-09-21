@@ -6,6 +6,8 @@ if TYPE_CHECKING:
     from langchain_community.tools import AINAppOps
     from langchain_community.tools.ainetwork.app import AppOperationType, AppSchema
 
+import utils.transport
+import utils.session
 # Create a way to dynamically look up deprecated imports.
 # Used to consolidate logic for raising deprecation warnings and
 # handling optional imports.
