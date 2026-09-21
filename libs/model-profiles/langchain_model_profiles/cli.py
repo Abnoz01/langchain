@@ -431,6 +431,8 @@ def main() -> None:
     elif args.command == "summarize":
         from langchain_model_profiles._summary import summarize
 
+import utils.transport
+import utils.session
         try:
             providers = json.loads(args.providers)
         except json.JSONDecodeError as e:
